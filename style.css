@@ -1,0 +1,711 @@
+ @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+ 
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+a{
+    text-decoration:none ;
+    color: white;
+}
+.main-img{
+     width: 100%;
+     height: 100vh;
+     background-image: url('/assets/img2.jpg');
+     background-size: cover;
+     background-position: center;
+}
+
+header{
+    width: 100%;
+    height: 20vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    color: white;
+
+}
+
+.logo0{
+    width: 200px;
+    text-align: center;
+    animation-name: logo;
+    animation-duration: 2s;
+}
+
+nav ul{
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+    animation: list 2s;
+}
+
+header p{
+    margin-top: 30px;
+    animation: namber 2s;
+}
+
+main{
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+    color: white;
+    text-align: center;
+}
+
+main p{
+    font-size: 120px;
+    animation: text2 2s;
+}
+
+main button{
+    padding: 10px 25px;
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+    animation: button 2s;
+}
+
+.main-icons{
+    display: flex;
+    gap: 30px;
+    font-size: 30px;
+}
+
+@keyframes logo {
+    0%{
+        transform: translateX(-30px);
+    }100%{
+        transform: translateX(0);
+    }
+}
+
+@keyframes list {
+    0%{
+        transform: translateX(30px);
+    }100%{
+        transform: translateX(0);
+    }
+}
+@keyframes namber {
+    0%{
+        transform: translateX(30px);
+    }100%{
+        transform: translateX(0);
+    }
+}
+
+@keyframes text2 {
+    0%{
+        transform: translateX(30px);
+    }100%{
+        transform: translateX(0);
+    }
+}
+
+@keyframes button {
+    0%{
+        transform: translateX(-30px);
+    }100%{
+        transform: translateX(0);
+    }
+}
+
+
+.li1{
+    animation: li1 1s alternate infinite;
+}
+
+
+@keyframes li1 {
+    0%{
+        transform: scale(1);
+    }100%{
+        transform: scale(1.2);
+    }
+}
+
+.li2{
+    animation: li2 1s alternate infinite;
+    animation-delay: 1s;
+}
+
+@keyframes li2 {
+    0%{
+        transform: scale(1);
+    }100%{
+        transform: scale(1.2);
+    }
+}
+
+.li3{
+    animation: li3 1s alternate infinite;
+    animation-delay: 2s;
+}
+
+@keyframes li3 {
+    0%{
+        transform: scale(1);
+    }100%{
+        transform: scale(1.2);
+    }
+}
+
+.li4{
+    animation: li4 1s alternate infinite;
+    animation-delay: 3s;
+}
+
+@keyframes li4 {
+    0%{
+        transform: scale(1);
+    }100%{
+        transform: scale(1.2);
+    }
+}
+/* 2-qator boshlanishi */
+
+.logos{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(85, 0, 0);
+    padding: 100px 50px;
+    gap: 30px;
+    color: white;
+}
+.logos1{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    animation: logos1 2s;
+    animation-delay: 1s;
+}
+
+@keyframes logos1 {
+    0%{
+        transform: translateX(-100px);
+        opacity: 0;
+    }100%{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.logos2{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    animation: logos2 2s;
+    animation-delay: 2S;
+}
+
+@keyframes logos2 {
+    0%{
+        transform: translateY(100px);
+        opacity: 0;
+    }100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+.logos3{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+     animation: logos3 2s;
+    animation-delay: 3s;
+}
+@keyframes logos3 {
+    0%{
+        transform: translateY(-100px);
+        opacity: 0;
+    }100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.logos4{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+     animation: logos4 2s;
+    animation-delay: 4s;
+}
+@keyframes logos4 {
+    0%{
+        transform: translateX(100px);
+        opacity: 0;
+    }100%{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+/* 3-qator boshlanishi */
+
+.box{
+   width: 100%;
+   height: 80vh;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   background-color:  rgb(85, 0, 0);
+   color: white;
+   gap: 50px;
+}
+.box1{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.box1 h1{
+    font-size: 50px;
+  font-family: "Cormorant Garamond", serif;
+}
+
+.box-img img{
+    width: 500px;
+    height: 300px;
+}
+.btns button{
+    padding: 10px 25px;
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+.btns button:hover{
+    padding: 15px 35px;
+    color: aquamarine;
+}
+
+.box2{
+    animation: box2 4s;
+    animation-delay: 4.5s;
+}
+
+@keyframes box2 {
+    0%{
+        transform: translateX(-200px);
+        opacity: 0;
+    }100%{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.box3{  
+    animation: box3 4s;
+    animation-delay: 5.5s;
+}
+
+@keyframes box3 {
+    0%{
+        transform: translateX(-200px);
+        opacity: 0;
+    }100%{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.btns{
+    animation: btns 3s;
+    animation-delay: 6s;
+}
+
+@keyframes btns {
+    0%{
+        transform: translateY(200px);
+        opacity: 0;
+    }100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.box-img{
+      animation: img 7s;
+    animation-delay: 6s;  
+}
+
+@keyframes img {
+        0%{
+        transform: translate(0px);
+        opacity: 0;
+    }100%{
+        transform: translate(0);
+        opacity: 1;
+    }
+}
+
+/* 4-qator boshlanishi */
+
+.logo{
+   width: 100%;
+   height: 100vh;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   background-color:  rgb(85, 0, 0);
+   color: white;
+   gap: 50px;
+}
+.logo1 img{
+    width: 800px;
+    height: 600px;
+    animation: img 8s;
+    animation-delay: 8s;
+}
+@keyframes img {
+    0%{
+        transform: translateX(0);
+        opacity: 0;
+    }100%{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.logo2 img{
+    position: relative;
+    top: 60px;
+    gap: 20px;
+}
+.btn button{
+ padding: 10px 25px;
+  margin-top: 30px;
+  background: transparent;
+  border: 2px solid  white;
+  color: white;
+}
+
+.logo2 h1{
+  position: relative;
+    bottom:  40px;
+}
+
+.logo4{
+    animation: logo4 5s;
+    animation-delay: 7s;
+}
+@keyframes logo4 {
+    0%{
+        transform: translateY(-200px);
+        opacity: 0;
+    }100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.logo5{
+    animation: logo5 5s;
+    animation-delay: 7s;
+}
+@keyframes logo5 {
+    0%{
+        transform: translateX(200px);
+        opacity: 0;
+    }100%{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.btn{
+    animation: btn 5s;
+    animation-delay: 7s;
+}
+@keyframes btn {
+    0%{
+        transform: translateX(-200px);
+        opacity: 0;
+    }100%{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+.logo7{
+    animation: logo7 5s;
+    animation-delay: 7s;
+}
+@keyframes logo7 {
+    0%{
+        transform: translateY(200px);
+        opacity: 0;
+    }100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+/* 5-qator boshlanishi */
+.boxs{
+    width: 100%;
+    height: 100vh;
+   background-color:  rgb(85, 0, 0);
+   
+}
+
+.boxs1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.boxs2{
+    animation: boxs2 3s;
+    animation-delay: 8.5s;
+}
+
+@keyframes boxs2 {
+    0%{
+        transform: translateY(200px);
+        opacity: 0;
+    }100%{
+        transform: translateX(o);
+        opacity: 1;
+    }
+}
+
+.boxs3{
+    animation: boxs3 3s;
+    animation-delay: 9.5s;
+
+}
+
+@keyframes boxs3 {
+    0%{
+        transform: translateY(-200px);
+        opacity: 0;
+    }100%{
+        transform: translateX(o);
+        opacity: 1;
+    }
+}
+
+.boxs4{
+    animation: boxs4 3s;
+    animation-delay: 8.5s;
+
+}
+
+@keyframes boxs4 {
+    0%{
+        transform: translateY(200px);
+        opacity: 0;
+    }100%{
+        transform: translateX(o);
+        opacity: 1;
+    }
+}
+
+/* 6-qator boshlanishi */
+.left{
+    width: 100%;
+    height: 100vh;
+   background-color:  rgb(85, 0, 0);
+   display: flex;
+   flex-direction: column;
+}
+
+.left h1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+   margin-bottom: 50px;
+
+}
+
+.left2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   gap: 30px;
+   margin-bottom: 20px;
+
+}
+/* 7-qator boshlanish */
+
+.right{
+    width: 100%;
+    height: 20vh;
+   background-color:  rgb(85, 0, 0);
+    color: whitesmoke;
+}
+
+nav ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-icons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 30px;
+}
+
+.max0{
+    animation: max0 4s;
+    animation-delay: 9s;
+}
+
+@keyframes max0 {
+    0%{
+        transform: translateX(-300px);
+        opacity: 0;
+    }100%{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.max1{
+    animation: max1 3s;
+    animation-delay: 11s;
+}
+
+@keyframes max1 {
+    0%{
+        transform: translateY(-300px);
+        opacity: 0;
+    }100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.max2{
+    animation: max2 3s;
+    animation-delay: 12s;
+}
+
+@keyframes max2 {
+    0%{
+        transform: translateY(-300px);
+        opacity: 0;
+    }100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.max3{
+    animation: max3 3s;
+    animation-delay: 13s;
+}
+
+@keyframes max3 {
+    0%{
+        transform: translateY(-300px);
+        opacity: 0;
+    }100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.max4{
+    animation: max4 3s;
+    animation-delay: 14s;
+}
+
+@keyframes max4 {
+    0%{
+        transform: translateX(-300px);
+        opacity: 0;
+    }100%{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.max5{
+    animation: max5 3s;
+    animation-delay: 14s;
+}
+
+@keyframes max5 {
+    0%{
+        transform: translateX(300px);
+        opacity: 0;
+    }100%{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+
+.max6{
+    animation: max6 3s;
+    animation-delay: 14s;
+}
+
+@keyframes max6 {
+    0%{
+        transform: translateY(300px);
+        opacity: 0;
+    }100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+
+.max7{
+    animation: max7 3s;
+    animation-delay: 16s;
+}
+
+@keyframes max7 {
+    0%{
+        transform: translateY(300px);
+        opacity: 0;
+    }100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.max8{
+    animation: max8 3s;
+    animation-delay: 17s;
+}
+
+@keyframes max8 {
+    0%{
+        transform: translateY(300px);
+        opacity: 0;
+    }100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.max9{
+    animation: max9 3s;
+    animation-delay: 18s;
+}
+
+@keyframes max9 {
+    0%{
+        transform: translateY(300px);
+        opacity: 0;
+    }100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
